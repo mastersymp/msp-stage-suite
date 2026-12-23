@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MSP Stage Suite</title>
+<meta name="claude:search" content="Landing page for the MSP Stage Suite. It introduces StageM, a stage plot web app, and StageQ, a show playback and lighting app, with a link to open or download each. A lit stage picture leads, in MSP's gold and green. Also: product home page, suite front page.">
+<meta name="description" content="Plan the stage in MSP StageM. Run the songs and lights in MSP StageQ. Both are free.">
+<link rel="icon" href="assets/icon-256.png">
+<link rel="canonical" href="https://mastersymp.github.io/msp-stage-suite/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MSP Stage Suite">
+<meta property="og:url" content="https://mastersymp.github.io/msp-stage-suite/">
+<meta property="og:title" content="MSP Stage Suite: Plan the stage. Run the show.">
+<meta property="og:description" content="Plan the stage in MSP StageM. Run the songs and lights in MSP StageQ. Both are free.">
+<meta property="og:image" content="https://mastersymp.github.io/msp-stage-suite/assets/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A lit band stage above the words Plan the stage. Run the show.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mastersymp.github.io/msp-stage-suite/assets/share.jpg">
+<style>
+@font-face{font-family:Figtree;font-weight:300 900;font-display:swap;src:url(assets/Figtree-latin.woff2) format('woff2')}
+:root{color-scheme:light dark;
+  --bg:light-dark(#f2f2ec,#0e0e0b);--panel:light-dark(#fff,#191914);--ink:light-dark(#151510,#efefe6);
+  --muted:light-dark(#5d5d52,#a3a394);--line:light-dark(#dcdcd0,#2e2e26);
+  --name:light-dark(#3f6f00,#e3b505);--letter:light-dark(#b38d00,#7fae1e);
+  --green:#3f7300;--gold:#d4a800;--grad:linear-gradient(90deg,#d4a800,#7d8f00 55%,#2e5000)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--name)}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+h1,h2,h3,p,ol,ul{margin:0}
+h1{font-size:clamp(36px,5.4vw,60px);line-height:1.04;font-weight:900;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.1;font-weight:900;letter-spacing:-.015em;text-wrap:balance}
+.in{max-width:1180px;margin:0 auto;padding-inline:max(16px,3vw)}
+
+header{border-bottom:4px solid;border-image:var(--grad) 1;background:var(--panel)}
+header .in{display:flex;align-items:center;gap:14px;padding-block:10px}
+header img{height:44px;width:auto}
+header b{font-weight:900;font-size:19px;letter-spacing:.02em}
+nav{margin-left:auto;display:flex;gap:6px}
+nav a{padding:10px;color:var(--ink);text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+
+.stage{background:#0e0e0b}
+.stage img{width:100%;height:clamp(230px,46vh,520px);object-fit:cover;object-position:50% 34%}
+.intro{display:grid;grid-template-columns:1.1fr 1fr;gap:20px 56px;align-items:end;padding-block:clamp(28px,4vw,48px)}
+.intro p{font-size:19px;color:var(--muted)}
+
+.apps{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding-bottom:clamp(48px,6vw,80px)}
+.app{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.app>img{width:100%;aspect-ratio:16/9;object-fit:cover;border-bottom:1px solid var(--line)}
+.app>div{padding:24px;display:flex;flex-direction:column;gap:14px;flex:1}
+.app h2{color:var(--name)}
+.app h2 em{font-style:normal;color:var(--letter)}
+.tag{display:inline-block;font-size:14px;font-weight:700;letter-spacing:0;background:var(--gold);color:#151510;border-radius:5px;padding:4px 8px;margin-left:10px;vertical-align:.45em;line-height:1}
+.app ul{padding-left:20px;color:var(--muted)}
+.app li{margin:4px 0}
+.go{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 22px;border-radius:10px;background:var(--green);color:#fff;font-weight:700;text-decoration:none}
+.btn:hover{background:#335e00}
+.go span{color:var(--muted);font-size:15px}
+.more{padding:10px 0;font-weight:600}
+
+.link{background:var(--gold);color:#151510}
+.link .in{padding-block:clamp(44px,6vw,76px);display:grid;gap:32px}
+.link ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.link li{border-top:3px solid #151510;padding-top:14px}
+.link h3{font-size:21px;line-height:1.25;font-weight:800;margin-bottom:6px}
+.link p{max-width:68ch}
+
+.tablet .in{display:grid;grid-template-columns:1.25fr 1fr;gap:28px 56px;align-items:center;padding-block:clamp(48px,6vw,84px)}
+.tablet img{border-radius:14px;border:1px solid var(--line)}
+.tablet .txt{display:grid;gap:16px;justify-items:start}
+.tablet p{color:var(--muted)}
+.tablet p b{color:var(--ink)}
+
+footer{background:#1c3000;color:#eef3e0}
+footer .in{padding-block:36px;display:flex;flex-wrap:wrap;gap:18px 48px;justify-content:space-between}
+footer a{color:#f0c92e;display:inline-block;padding:8px 0;margin-right:18px}
+footer p{max-width:46ch}
+footer .small{font-size:14px;color:#c3cfa8;flex-basis:100%;max-width:none}
+footer .small a{padding:0;margin:0;color:inherit}
+
+@media(max-width:820px){
+  .intro,.apps,.link ol,.tablet .in{grid-template-columns:1fr}
+  .link ol{gap:22px}
+}
+@media(max-width:560px){header b{font-size:17px}nav a{padding:10px 6px}nav a.wide{display:none}.app>div{padding:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <img src="assets/msp-logo.png" width="480" height="304" alt="MSP">
+  <b>Stage Suite</b>
+  <nav aria-label="Products"><a href="#stagem">StageM</a><a href="#stageq">StageQ</a><a class="wide" href="#together">Together</a><a class="wide" href="#tablet">Tablet</a></nav>
+</div></header>
+
+<main>
+<div class="stage"><img src="assets/stage.jpg" width="2000" height="835" alt="An outdoor band stage at dusk, seen from the audience, with gold, green and blue lights on the truss"></div>
+
+<div class="in intro">
+  <h1>Plan the stage. Run the show.</h1>
+  <p>Two free apps for bands, churches and crews. Lay out the stage in StageM, then run the songs and lights in StageQ.</p>
+</div>
+
+<div class="in apps">
+  <section class="app" id="stagem">
+    <img src="assets/stagem-plan.jpg" width="1380" height="880" alt="A StageM plot from above: drums, amps, wedges, speakers and two lighting trusses">
+    <div>
+      <h2>STAGE<em>M</em><span class="tag">Beta</span></h2>
+      <p>Draw the stage plot and see it from any seat before you load in.</p>
+      <ul>
+        <li>Band, gear, trusses, lights and LED walls to scale</li>
+        <li>2D and 3D views, or lined up on a photo of the real stage</li>
+        <li>A tech rider and input list filled in from the plot</li>
+      </ul>
+      <div class="go"><a class="btn" href="https://mastersymp.github.io/msp-stage-m/app/">Open StageM</a><span>In your browser, and offline after that</span></div>
+      <a class="more" href="https://mastersymp.github.io/msp-stage-m/">More about StageM</a>
+    </div>
+  </section>
+
+  <section class="app" id="stageq">
+    <img src="assets/stageq-timeline.png" width="690" height="388" alt="StageQ showing lights on its stage view, above a song timeline with a green look and a red and blue chase">
+    <div>
+      <h2>STAGE<em>Q</em></h2>
+      <p>Press GO and the song plays, with the lights locked to it.</p>
+      <ul>
+        <li>A cue list for songs, lighting and stops</li>
+        <li>Looks, chases and effects placed on each song’s waveform</li>
+        <li>DMX over USB, Art-Net or sACN, and SMPTE timecode out</li>
+      </ul>
+      <div class="go"><a class="btn" href="https://mastersymp.github.io/msp-stage-q/">Download StageQ</a><span>For Mac and Windows</span></div>
+      <a class="more" href="https://mastersymp.github.io/msp-stage-q/#requirements">What you need to run it</a>
+    </div>
+  </section>
+</div>
+
+<section class="link" id="together"><div class="in">
+  <h2>Your lights move from the plot to the show</h2>
+  <ol>
+    <li><h3>Place them in StageM</h3><p>Hang the lights on the trusses, aim them and set their DMX addresses.</p></li>
+    <li><h3>Save the StageQ file</h3><p>In StageM, choose <b>Export</b>, then <b>StageQ file…</b></p></li>
+    <li><h3>Load it in StageQ</h3><p>Choose <b>File</b>, then <b>Load Lighting Template…</b>, and start programming.</p></li>
+  </ol>
+  <!-- LAUNCH: replace this paragraph once whole plots open in the released StageQ. -->
+  <p>The file carries your lights, straight trusses and towers, DMX addresses, stage size and a photo backdrop. Drums, risers, speakers, LED walls and the room stay in StageM for now.</p>
+</div></section>
+
+<section class="tablet" id="tablet"><div class="in">
+  <img src="assets/stageq-remote.jpg" width="1400" height="973" loading="lazy" alt="StageQ Remote on a tablet, with the cue list on the left and a large GO button on the right">
+  <div class="txt">
+    <h2>Run it from a tablet or phone</h2>
+    <p><b>StageQ Remote</b> puts the cue list and GO in your hand, over the same WiFi as the computer running StageQ.</p>
+    <p><b>StageQ GO</b> plays a whole show’s audio from the tablet itself, with no computer. It has no lighting.</p>
+    <a class="btn" href="https://mastersymp.github.io/msp-stage-q/app/">Open StageQ GO</a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="in">
+  <p>StageM and StageQ are free. If they help your shows, you can support them with a PayPal donation.<br>
+    <a href="https://paypal.me/OJSymister" rel="noopener">Donate in US dollars</a><a href="https://paypal.me/OSymister" rel="noopener">Donate in Jamaican dollars</a></p>
+  <p>Something not working?<br>
+    <a href="https://github.com/mastersymp/msp-stage-m/issues">Report a StageM problem</a><a href="https://github.com/mastersymp/msp-stage-q/issues">Report a StageQ problem</a></p>
+  <p class="small">MasterSym Productions. Figtree font under the <a href="assets/OFL.txt">SIL Open Font License</a>.</p>
+</div></footer>
+</body>
+</html>
