@@ -4,4 +4,4 @@ The landing page for [MSP StageM](https://github.com/mastersymp/msp-stage-m) and
 
 One static page, `index.html`, with its pictures and font in `assets/`. There is no build step. GitHub Pages serves the `main` branch, so a change is live a minute or two after it is merged.
 
-When whole StageM plots open in the released StageQ, replace the paragraph marked `LAUNCH` in `index.html`.
+The page says whole StageM plots need StageQ 1.14.0 or newer, which is a beta. When the stable StageQ is 1.14.0 or newer, take the beta sentence out of `index.html` (there is a comment beside it).
