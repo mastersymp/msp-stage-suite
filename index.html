@@ -74,6 +74,8 @@ nav a:hover{text-decoration:underline}
 .link li{border-top:3px solid #151510;padding-top:14px}
 .link h3{font-size:21px;line-height:1.25;font-weight:800;margin-bottom:6px}
 .link p{max-width:68ch}
+.link a{color:inherit;font-weight:700}
+.link a:focus-visible{outline-color:#151510}
 
 .tablet .in{display:grid;grid-template-columns:1.25fr 1fr;gap:28px 56px;align-items:center;padding-block:clamp(48px,6vw,84px)}
 .tablet img{border-radius:14px;border:1px solid var(--line)}
@@ -144,14 +146,15 @@ footer .small a{padding:0;margin:0;color:inherit}
 </div>
 
 <section class="link" id="together"><div class="in">
-  <h2>Your lights move from the plot to the show</h2>
+  <h2>Your whole stage moves from the plot to the show</h2>
   <ol>
-    <li><h3>Place them in StageM</h3><p>Hang the lights on the trusses, aim them and set their DMX addresses.</p></li>
+    <li><h3>Draw it in StageM</h3><p>Place the band, gear and speakers. Hang the lights, aim them and set their DMX addresses.</p></li>
     <li><h3>Save the StageQ file</h3><p>In StageM, choose <b>Export</b>, then <b>StageQ file…</b></p></li>
-    <li><h3>Load it in StageQ</h3><p>Choose <b>File</b>, then <b>Load Lighting Template…</b>, and start programming.</p></li>
+    <li><h3>Open it in StageQ</h3><p>Open your show, then choose <b>File</b> and <b>Open StageM Plot…</b></p></li>
   </ol>
-  <!-- LAUNCH: replace this paragraph once whole plots open in the released StageQ. -->
-  <p>The file carries your lights, straight trusses and towers, DMX addresses, stage size and a photo backdrop. Drums, risers, speakers, LED walls and the room stay in StageM for now.</p>
+  <p>Drums, risers, speakers, LED walls and the room come across with the lights and trusses, and show in StageQ’s 2D and 3D views. Lights already in your show are matched and moved into place, so your cues and looks keep working.</p>
+  <!-- When channels.json in msp-stage-q names 1.14.0 or newer as stable, drop the beta sentence. -->
+  <p><b>Needs StageQ 1.14.0 or newer.</b> That’s a beta for now, so look for Beta on the <a href="https://mastersymp.github.io/msp-stage-q/">StageQ download page</a>. The stable version doesn’t open whole plots yet.</p>
 </div></section>
 
 <section class="tablet" id="tablet"><div class="in">
